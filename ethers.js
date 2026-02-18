@@ -63,12 +63,3 @@ console.log("Signature:", signature);
 
 const recoveredAddress = ethers.verifyMessage(message, signature);
 console.log("Signer matches:", recoveredAddress === signingWallet.address);
-
-
-echo "# cryptography_assignment" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin git@github.com:Diam0naz/cryptography_assignment.git
-git push -u origin main
